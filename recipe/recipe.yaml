@@ -1,5 +1,5 @@
 context:
-  version: "7.4.0"
+  version: "7.4.1"
 
 package:
   name: esgvoc
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/e/esgvoc/esgvoc-${{ version }}.tar.gz
-  sha256: 73f5ba4ead89d4ce575eb352ac07934723f8f11e237cbc53970851a1a073eeec
+  sha256: c4b4a523b2a5b2b1fb6b9cd6143aac28c515dbb9152c1feee038da93f9728688
 
 build:
   noarch: python
